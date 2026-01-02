@@ -1,0 +1,281 @@
+*{
+    margin:0;
+    padding:0;
+    background-color:grey;
+}
+.hero-section{
+    display:flex;
+}
+.navbar{
+    display:flex;
+   margin-left:650px;
+    gap:50px;
+    border-radius:10px;
+    box-shadow:0 25px 35px;
+    margin-bottom:70px;
+    padding-left:20px;
+    padding-right:20px;
+   
+}
+
+    
+    
+.home1{
+    display:flex;
+}
+
+.logo{
+    display:flex;
+    margin-top:50px;
+    border-radius:20px;
+    box-shadow:0 15px 25px;
+    padding:10px;
+   
+}
+.restuarnt-icon{
+    color:rgb(152, 147, 121);
+   
+}
+.name{
+    margin-left:10px;
+    font-size: 50px;
+  color:black;
+  
+}
+.logo{
+   text-align: center;
+}
+.home{
+    
+    border-radius:20px;
+    display:flex;
+ color: black;
+  padding:10px;
+  text-decoration: none;
+}
+.contact{
+ 
+ border-radius:20px;
+   
+ color: black;
+  padding:10px;
+  text-decoration: none;
+}
+.menu{
+     
+     border-radius:20px;
+  
+ color: black;
+    
+     padding:10px;
+     text-decoration: none;
+}
+.about{
+     
+     border-radius:20px;
+   
+ color: black;
+    
+ padding:10px;
+ text-decoration: none;
+} 
+.home:hover{
+    background-color:gold;
+}
+.menu:hover{
+    background-color:gold;
+}
+.about:hover{
+    background-color:gold;
+}
+.contact:hover{
+    background-color:gold;
+}
+.home-icon{
+    padding-top:10px;
+    gap:10px;
+}
+h6{
+    font-size:20px;
+   background-color: rgb(94, 88, 88);
+    margin:30px;
+    margin-top:50px;
+border-radius:20px;
+box-shadow:0 25px 35px;
+
+margin-right:1050px;
+padding-left:50px;
+padding:20px;
+}
+.img{
+    height:400px;
+    width:800px;
+    object-fit: cover;
+    margin-right:50px;
+}
+    .rest{
+        display:flex;
+
+    }
+    .lines h1{
+        padding-left:50px;
+        padding-top:20px;
+        font-size: 40px;
+    }
+    .line{
+        font-size:40px;
+        padding-top:40px;
+        padding-left:20px;
+    }
+.sumbit{
+height:40px;
+width:150px;
+background-color:gold;
+margin-left:200px;
+color:black;
+font-size:30px;
+}
+.sumbit:hover{
+    background-color:aqua;
+
+}
+h2{
+    text-align: center;
+    font-size:40px;
+    margin-left:450px;
+    margin-right:450px;
+    background-color:black;
+    color:white;
+    border-radius:18px;
+    box-shadow:0 25px 35px;
+}
+.menu-photo{
+    width:350px;
+    height:190px;
+    margin-left:10px;
+}
+.dish{
+    display:flex;
+    flex-direction: column;
+    margin-left:80px;
+text-align: center;
+     border-radius: 18px;
+    box-shadow: 0 25px 35px;
+    padding-top:20px;
+    padding-right:10px;
+}
+.dis{
+    margin-left:35px;
+    text-align:center;
+    margin-top:10px;
+    font-size:20px;
+    
+}
+
+h2{
+    margin-top:70px;
+}
+.dish1{
+    text-align:center;
+     border-radius: 18px;
+    box-shadow: 0 25px 35px;
+    padding-top:20px;
+    padding-right:10px;
+}
+.dish2{
+    text-align:center;
+     border-radius: 18px;
+    box-shadow: 0 25px 35px;
+    padding-top:20px;
+    padding-right:10px;
+}
+.menu1{
+    display:flex;
+    flex-direction:row;
+    gap:150px;
+    margin-top:100px;
+   
+}
+.rest-image{
+    width:650px;
+    height:400px;
+  margin-left:430px;
+    margin-top:50px;
+}
+.about-us{
+    display: flex;
+    gap:30px;
+    font-size:30px;
+    margin-left:10px;
+}
+.about-us h4 {
+margin-top:30px;
+text-align:center;
+padding-right:30px;
+border-radius:18px;
+box-shadow:0 15px 25px;
+}
+.about-boxes p{
+    margin-left:10px;
+}
+.about-us p{
+    margin-top:20px;
+    border-radius:18px;
+    padding-top:20px;
+}
+.quote{
+    font-size:40px;
+    text-align:center;
+    margin-top:30px;
+    border-radius:18px;
+    box-shadow:0 15px 25px;
+    background-color:black;
+    color:gold;
+}
+.contact1 {
+    padding: 60px;
+    text-align: center;
+}
+
+.contact1 form {
+    max-width: 400px;
+    margin: auto;
+}
+h3{
+    font-size:50px;
+    border-radius:18px;
+    box-shadow:0 15px 25px;
+    margin-left:450px;
+    margin-right:450px;
+    color:black;
+    margin-bottom:20px;
+    
+    background-color:rgb(124, 95, 95);
+}
+.contact1 input,
+.contact1 textarea {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    background-color:rgb(2, 43, 43);
+}
+
+.contact1 button {
+    width: 100%;
+    padding: 12px;
+    border: none;
+    background: #ffb703;
+    border-radius: 25px;
+    cursor: pointer;
+}
+
+/* Footer */
+footer {
+    background: #111;
+    color: white;
+    text-align: center;
+    padding: 15px;
+
+}
